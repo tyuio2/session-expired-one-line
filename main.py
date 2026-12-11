@@ -7,7 +7,7 @@ makes no network calls, and reads no clock or random input.
 
 import os
 
-LINE = "Your session has expired, please log in again. Your 47-minute form is gone, your cart is empty, and the only thing this site remembers is your wrong password."
+LINE = "Your session has expired, please log in again. Your 47-minute form is gone, and all this site remembers is your wrong password."
 
 
 def main() -> int:
